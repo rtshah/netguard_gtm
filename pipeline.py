@@ -605,6 +605,7 @@ def query_formulary(ndc: str, conn: sqlite3.Connection) -> list[tuple]:
 def compute_part_d_stats(drug_list: list[dict], conn: sqlite3.Connection) -> dict:
     """Aggregate Part D formulary stats across all drugs for a manufacturer."""
     part_d_drug_count = 0
+    specialty_tier_drug_count = 0
     tier_levels = []
     any_prior_auth = False
     any_step_therapy = False
@@ -620,20 +621,26 @@ def compute_part_d_stats(drug_list: list[dict], conn: sqlite3.Connection) -> dic
         rows = query_formulary(ndc, conn)
         if rows:
             part_d_drug_count += 1
+            ndc_has_specialty = False
             for tier, pa, st, ql in rows:
                 if tier and tier > 0:
                     tier_levels.append(tier)
+                if tier == 5:
+                    ndc_has_specialty = True
                 if pa:
                     any_prior_auth = True
                 if st:
                     any_step_therapy = True
                 if ql:
                     any_quantity_limit = True
+            if ndc_has_specialty:
+                specialty_tier_drug_count += 1
 
     avg_tier = round(sum(tier_levels) / len(tier_levels), 2) if tier_levels else 0.0
 
     return {
         "part_d_drug_count": part_d_drug_count,
+        "specialty_tier_drug_count": specialty_tier_drug_count,
         "avg_tier_level": avg_tier,
         "has_prior_auth": any_prior_auth,
         "has_step_therapy": any_step_therapy,
@@ -680,10 +687,11 @@ def score_part_d(part_d_drug_count: int) -> int:
         return 0
 
 
-def score_restrictions(has_prior_auth: bool, has_step_therapy: bool) -> int:
-    if has_prior_auth and has_step_therapy:
+def score_specialty_tier(specialty_tier_drug_count: int) -> int:
+    """Component D: Specialty Tier Presence (0–20 pts)."""
+    if specialty_tier_drug_count >= 3:
         return 20
-    elif has_prior_auth or has_step_therapy:
+    elif specialty_tier_drug_count >= 1:
         return 10
     else:
         return 0
@@ -862,6 +870,7 @@ def run_pipeline(csv_path: str, api_key: str, cms_file: str | None):
         else:
             part_d_stats = {
                 "part_d_drug_count": 0,
+                "specialty_tier_drug_count": 0,
                 "avg_tier_level": 0.0,
                 "has_prior_auth": False,
                 "has_step_therapy": False,
@@ -874,11 +883,8 @@ def run_pipeline(csv_path: str, api_key: str, cms_file: str | None):
         s_drug_count = score_drug_count(active_rx_count)
         s_atc = score_atc(list(atc_level1))
         s_part_d = score_part_d(part_d_stats["part_d_drug_count"])
-        s_restrictions = score_restrictions(
-            part_d_stats["has_prior_auth"],
-            part_d_stats["has_step_therapy"],
-        )
-        total_score = s_drug_count + s_atc + s_part_d + s_restrictions
+        s_specialty_tier = score_specialty_tier(part_d_stats["specialty_tier_drug_count"])
+        total_score = s_drug_count + s_atc + s_part_d + s_specialty_tier
         priority_tier = assign_priority_tier(total_score, no_rx)
 
         results.append({
@@ -892,6 +898,7 @@ def run_pipeline(csv_path: str, api_key: str, cms_file: str | None):
             "atc_level3_codes": " | ".join(sorted(atc_level3)),
             "therapeutic_areas": " | ".join(sorted(therapeutic_areas)),
             "part_d_drug_count": part_d_stats["part_d_drug_count"],
+            "specialty_tier_drug_count": part_d_stats["specialty_tier_drug_count"],
             "avg_tier_level": part_d_stats["avg_tier_level"],
             "has_prior_auth": part_d_stats["has_prior_auth"],
             "has_step_therapy": part_d_stats["has_step_therapy"],
@@ -899,7 +906,7 @@ def run_pipeline(csv_path: str, api_key: str, cms_file: str | None):
             "score_drug_count": s_drug_count,
             "score_atc": s_atc,
             "score_part_d": s_part_d,
-            "score_restrictions": s_restrictions,
+            "score_specialty_tier": s_specialty_tier,
             "total_score": total_score,
             "priority_tier": priority_tier,
             **contacts,
@@ -917,9 +924,9 @@ def run_pipeline(csv_path: str, api_key: str, cms_file: str | None):
         "labeler_code", "labeler_name", "openfda_match_status",
         "active_rx_drug_count", "drug_brand_names", "drug_generic_names",
         "atc_level1_codes", "atc_level3_codes", "therapeutic_areas",
-        "part_d_drug_count", "avg_tier_level",
+        "part_d_drug_count", "specialty_tier_drug_count", "avg_tier_level",
         "has_prior_auth", "has_step_therapy", "has_quantity_limit",
-        "score_drug_count", "score_atc", "score_part_d", "score_restrictions",
+        "score_drug_count", "score_atc", "score_part_d", "score_specialty_tier",
         "total_score", "priority_tier",
         "legal_contact_name", "legal_contact_email",
         "invoice_contact_name", "invoice_contact_email",

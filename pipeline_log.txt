@@ -477,3 +477,105 @@
 2026-03-30 14:00:37,340 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
 2026-03-30 14:00:37,341 [INFO] Priority tiers — High: 25, Medium: 501, Low: 226, No Rx: 74
 2026-03-30 14:01:26,257 [WARNING] Request error on https://rxnav.nlm.nih.gov/REST/approximateTerm.json: HTTPSConnectionPool(host='rxnav.nlm.nih.gov', port=443): Read timed out. (read timeout=30). Retry 1 in 2.0s
+2026-03-30 14:26:04,425 [INFO] Step 3: Checking Part D formulary coverage...
+2026-03-30 14:26:04,425 [INFO] Assembling final results and computing scores...
+2026-03-30 14:26:04,623 [INFO] === Pipeline complete at 2026-03-30 14:26:04.623605 (elapsed: 1:48:51.593952) ===
+2026-03-30 14:26:04,623 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
+2026-03-30 14:26:04,623 [INFO] Priority tiers — High: 0, Medium: 524, Low: 228, No Rx: 74
+2026-03-30 14:49:12,364 [WARNING] Request error on https://rxnav.nlm.nih.gov/REST/rxcui.json: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')). Retry 1 in 2.0s
+2026-03-30 15:07:37,188 [INFO] Step 3: Checking Part D formulary coverage...
+2026-03-30 15:07:37,189 [INFO] Assembling final results and computing scores...
+2026-03-30 15:07:37,371 [INFO] === Pipeline complete at 2026-03-30 15:07:37.370245 (elapsed: 2:34:54.309334) ===
+2026-03-30 15:07:37,371 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
+2026-03-30 15:07:37,371 [INFO] Priority tiers — High: 0, Medium: 524, Low: 228, No Rx: 74
+2026-03-30 16:11:56,372 [INFO] === NetGuard Pipeline started at 2026-03-30 16:11:56.372899 ===
+2026-03-30 16:11:56,445 [INFO] Cache sizes — OpenFDA: 704, RxNorm: 3833, RxClass: 3065
+2026-03-30 16:11:56,445 [INFO] Loading /Users/rahulshah/Desktop/netguard_gtm/4Q2025-LabelerContacts.csv
+2026-03-30 16:11:56,455 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 16:11:56,455 [INFO] Loading CMS formulary file: basic drugs formulary file  PPUF_2025Q4.txt
+2026-03-30 16:11:56,456 [INFO] CMS formulary already loaded in SQLite — skipping import.
+2026-03-30 16:11:56,456 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
+2026-03-30 16:11:56,481 [INFO] OpenFDA: 74 no-match manufacturers, 0 with no active Rx products
+2026-03-30 16:11:56,481 [INFO] No-match manufacturers:
+  00003 | E.R. SQUIBB & SONS, LLC.
+  00024 | SANOFI-AVENTIS, US LLC
+  00053 | CSL BEHRING L.L.C.
+  00088 | SANOFI-AVENTIS U.S.LLC
+  00096 | PERSON & COVEY, INC.
+  00132 | C B FLEET COMPANY INC
+  00224 | KONSYL PHARMACEUTICALS, INC.
+  00406 | SPEC GX, LLC
+  13107 | AUROBINDO PHARMA USA, INC.
+  21922 | ENCUBE ETHICALS PVT. LTD.
+  23635 | SPEC GX, LLC.
+  24658 | PURACAP LAB. DBA BLU PHARMACEUTICALS
+  42195 | XSPIRE PHARMA LLC
+  42385 | LAURUS LABS PRIVATE LIMITED
+  43547 | SOLCO HEALTHCARE USA, LLC
+  45043 | MANCHESTER PHARMACEUTICALS CORPORATION
+  50844 | LNK INTERNATIONAL, INC.
+  51097 | Alexza Pharmaceuticals Inc.
+  51285 | TEVA WOMENS HEALTH INC
+  51672 | TARO PHARMACEUTICALS USA,  INC.
+  52054 | AMEDRA PHARMACEUTICALS, LLC
+  53097 | THE PHARMA NETWORK, LLC
+  54505 | LINEAGE THERAPEUTICS INC.
+  54643 | SANDOZ MANUFACTURING INC
+  54828 | Life Molecular Imaging, Ltd
+  54859 | LLORENS PHARMACEUTICALS INT'L DIVISION
+  55670 | MOORE MEDICAL
+  59365 | COOPER SURGICAL INC.
+  59528 | NEPHRO-TECH, INC.
+  59627 | BIOGEN IDEC MA, INC.
+  59651 | AUROBINDO PHARMA USA, INC.
+  61476 | GC Biopharma USA, Inc.
+  64720 | COREPHARMA, LLC
+  64875 | DANCO LABORATORIES, LLC
+  64950 | LEHIGH VALLEY TECHNOLOGIES, INC.
+  66215 | ACTELION PHARMACEUTICALS U.S., INC.
+  67112 | MEDECOR PHARMA, LLC
+  67308 | DUSA PHARMACEUTICALS, INC.
+  67877 | ASCEND LABORATORIES, L.L.C.
+  68418 | BIOCODEX, INC.
+  68611 | ALIMERA SCIENCES, INC.
+  69516 | INTERCEPT PHARMACEUTICALS, INC.
+  69528 | Metacel Pharmaceuticals
+  69660 | CLOVIS ONCOLOGY, INC.
+  69911 | CSL BEHRING LEGNAU AG
+  70211 | TYCHASIS CORPORATION
+  70257 | SAOL THERAPEUTICS, INC.
+  70510 | MITSUBISHI TANABE PHARMA AMERICA, INC.
+  70752 | QUAGEN PHARMACUETICALS LLC
+  70839 | NODEN PHARMA USA, INC.
+  71090 | STRONGBRIDGE U.S. INC.
+  71127 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT
+  71800 | Innovida Pharmaceutique Corporation
+  71981 | DOMPE FARMACEUTICI S.P.A.
+  72126 | AKCEA THERAPEUTICS, INC.
+  72495 | MILLICENT U.S., INC.
+  72928 | Q BIOMED, INC.
+  73079 | Eiger Biopharmaceuticals Inc.
+  73179 | Reata Pharmaceuticals, Inc.
+  73534 | Avalo Therapeutics Inc.
+  73536 | Pharmaessentia Corporation
+  73606 | APL Sales I LLC
+  73607 | Amivas (US), LLC
+  75788 | SCYNEXIS, INC.
+  76388 | ASPEN GLOBAL INCORPORATED
+  80203 | Bioverativ U.S. LLC
+  81672 | Dermavant Sciences Inc.
+  81749 | Calliditas Therapeutics US Inc.
+  81964 | US Antibiotics
+  82036 | Zambon USA, Ltd
+  82154 | zr pharma& GmbH
+  82829 | Iveric Bio Inc.
+  84054 | Alpha Cognition USA, Inc.
+  85633 | Estiva Generics
+2026-03-30 16:11:56,481 [INFO] Step 2: Classifying drugs via RxNorm/RxClass...
+2026-03-30 16:11:56,489 [INFO] Unique generic names to classify: 5868
+2026-03-30 16:11:56,489 [INFO] Using 8 parallel workers for RxNorm/RxClass lookups
+2026-03-30 16:11:56,526 [INFO] Step 3: Checking Part D formulary coverage...
+2026-03-30 16:11:56,526 [INFO] Assembling final results and computing scores...
+2026-03-30 16:11:57,451 [INFO] === Pipeline complete at 2026-03-30 16:11:57.451002 (elapsed: 0:00:01.078103) ===
+2026-03-30 16:11:57,451 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
+2026-03-30 16:11:57,451 [INFO] Priority tiers — High: 21, Medium: 505, Low: 226, No Rx: 74
