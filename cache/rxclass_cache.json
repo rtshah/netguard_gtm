@@ -1,0 +1,2096 @@
+{
+  "1551291": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BJ",
+      "className": "Glucagon-like peptide-1 (GLP-1) analogues",
+      "atcLevel": 4
+    }
+  ],
+  "1745099": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AC",
+      "className": "Interleukin inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2668385": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AC",
+      "className": "Interleukin inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2376838": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10A",
+      "className": "A10A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10AB",
+      "className": "Insulins and analogues for injection, fast-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AC",
+      "className": "Insulins and analogues for injection, intermediate-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AD",
+      "className": "Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting",
+      "atcLevel": 4
+    }
+  ],
+  "2047232": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AF",
+      "className": "Janus-associated kinase (JAK) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1535922": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FG",
+      "className": "VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "282443": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01B",
+      "className": "L01B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01BA",
+      "className": "Folic acid analogues",
+      "atcLevel": 4
+    }
+  ],
+  "1723738": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FE",
+      "className": "EGFR (Epidermal Growth Factor Receptor) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "114260": [
+    {
+      "classId": "H",
+      "className": "H",
+      "atcLevel": 1
+    },
+    {
+      "classId": "H05",
+      "className": "H05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "H05A",
+      "className": "H05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "H05AA",
+      "className": "Parathyroid hormones and analogues",
+      "atcLevel": 4
+    }
+  ],
+  "2629338": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01E",
+      "className": "L01E",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01EL",
+      "className": "Bruton's tyrosine kinase (BTK) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2687965": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N06",
+      "className": "N06",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N06D",
+      "className": "N06D",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N06DX",
+      "className": "Other anti-dementia drugs",
+      "atcLevel": 4
+    }
+  ],
+  "166551": [
+    {
+      "classId": "G",
+      "className": "G",
+      "atcLevel": 1
+    },
+    {
+      "classId": "G03",
+      "className": "G03",
+      "atcLevel": 2
+    },
+    {
+      "classId": "G03X",
+      "className": "G03X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "G03XC",
+      "className": "Selective estrogen receptor modulators",
+      "atcLevel": 4
+    }
+  ],
+  "253182": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10A",
+      "className": "A10A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10AB",
+      "className": "Insulins and analogues for injection, fast-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AC",
+      "className": "Insulins and analogues for injection, intermediate-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AD",
+      "className": "Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AE",
+      "className": "Insulins and analogues for injection, long-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AF",
+      "className": "Insulins and analogues for inhalation",
+      "atcLevel": 4
+    }
+  ],
+  "86009": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10A",
+      "className": "A10A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10AB",
+      "className": "Insulins and analogues for injection, fast-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AC",
+      "className": "Insulins and analogues for injection, intermediate-acting",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10AD",
+      "className": "Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting",
+      "atcLevel": 4
+    }
+  ],
+  "693316": [],
+  "1946825": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01E",
+      "className": "L01E",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01EF",
+      "className": "Cyclin-dependent kinase (CDK) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2589006": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10A",
+      "className": "A10A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10AE",
+      "className": "Insulins and analogues for injection, long-acting",
+      "atcLevel": 4
+    }
+  ],
+  "2372689": [
+    {
+      "classId": "V",
+      "className": "V",
+      "atcLevel": 1
+    },
+    {
+      "classId": "V09",
+      "className": "V09",
+      "atcLevel": 2
+    },
+    {
+      "classId": "V09A",
+      "className": "V09A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "V09AX",
+      "className": "Other central nervous system diagnostic radiopharmaceuticals",
+      "atcLevel": 4
+    }
+  ],
+  "2725912": [],
+  "2601723": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BX",
+      "className": "Other blood glucose lowering drugs, excl. insulins",
+      "atcLevel": 4
+    }
+  ],
+  "476250": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N06",
+      "className": "N06",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N06A",
+      "className": "N06A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N06AX",
+      "className": "Other antidepressants",
+      "atcLevel": 4
+    }
+  ],
+  "353103": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N06",
+      "className": "N06",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N06B",
+      "className": "N06B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N06BA",
+      "className": "Centrally acting sympathomimetics",
+      "atcLevel": 4
+    }
+  ],
+  "1427224": [
+    {
+      "classId": "V",
+      "className": "V",
+      "atcLevel": 1
+    },
+    {
+      "classId": "V09",
+      "className": "V09",
+      "atcLevel": 2
+    },
+    {
+      "classId": "V09A",
+      "className": "V09A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "V09AX",
+      "className": "Other central nervous system diagnostic radiopharmaceuticals",
+      "atcLevel": 4
+    }
+  ],
+  "2370147": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01E",
+      "className": "L01E",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01EX",
+      "className": "Other protein kinase inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "358263": [
+    {
+      "classId": "G",
+      "className": "G",
+      "atcLevel": 1
+    },
+    {
+      "classId": "G04",
+      "className": "G04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "G04C",
+      "className": "G04C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "G04CB",
+      "className": "Testosterone-5-alpha reductase inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "C",
+      "className": "C",
+      "atcLevel": 1
+    },
+    {
+      "classId": "C02",
+      "className": "C02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "C02K",
+      "className": "C02K",
+      "atcLevel": 3
+    },
+    {
+      "classId": "C02KX",
+      "className": "Antihypertensives for pulmonary arterial hypertension",
+      "atcLevel": 4
+    },
+    {
+      "classId": "G04B",
+      "className": "G04B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "G04BE",
+      "className": "Drugs used in erectile dysfunction",
+      "atcLevel": 4
+    }
+  ],
+  "61148": [
+    {
+      "classId": "H",
+      "className": "H",
+      "atcLevel": 1
+    },
+    {
+      "classId": "H01",
+      "className": "H01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "H01A",
+      "className": "H01A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "H01AC",
+      "className": "Somatropin and somatropin agonists",
+      "atcLevel": 4
+    }
+  ],
+  "1294588": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N05",
+      "className": "N05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N05A",
+      "className": "N05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N05AH",
+      "className": "Diazepines, oxazepines, thiazepines and oxepines",
+      "atcLevel": 4
+    }
+  ],
+  "2256930": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N02",
+      "className": "N02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N02C",
+      "className": "N02C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N02CC",
+      "className": "Selective serotonin (5HT1) agonists",
+      "atcLevel": 4
+    }
+  ],
+  "2058868": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N02",
+      "className": "N02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N02C",
+      "className": "N02C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N02CD",
+      "className": "Calcitonin gene-related peptide (CGRP) antagonists",
+      "atcLevel": 4
+    }
+  ],
+  "274783": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10A",
+      "className": "A10A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10AE",
+      "className": "Insulins and analogues for injection, long-acting",
+      "atcLevel": 4
+    }
+  ],
+  "2693778": [
+    {
+      "classId": "D",
+      "className": "D",
+      "atcLevel": 1
+    },
+    {
+      "classId": "D11",
+      "className": "D11",
+      "atcLevel": 2
+    },
+    {
+      "classId": "D11A",
+      "className": "D11A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "D11AH",
+      "className": "Agents for dermatitis, excluding corticosteroids",
+      "atcLevel": 4
+    }
+  ],
+  "2055808": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J05",
+      "className": "J05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J05A",
+      "className": "J05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J05AG",
+      "className": "Non-nucleoside reverse transcriptase inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "J05AR",
+      "className": "Antivirals for treatment of HIV infections, combinations",
+      "atcLevel": 4
+    },
+    {
+      "classId": "J05AF",
+      "className": "Nucleoside and nucleotide reverse transcriptase inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "194337": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01X",
+      "className": "L01X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01XH",
+      "className": "Histone deacetylase (HDAC) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2686972": [],
+  "1600501": [],
+  "2624741": [],
+  "2184141": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J01",
+      "className": "J01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J01D",
+      "className": "J01D",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J01DH",
+      "className": "Carbapenems",
+      "atcLevel": 4
+    }
+  ],
+  "754763": [],
+  "729717": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BH",
+      "className": "Dipeptidyl peptidase 4 (DPP-4) inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BA",
+      "className": "Biguanides",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BD",
+      "className": "Combinations of oral blood glucose lowering drugs",
+      "atcLevel": 4
+    }
+  ],
+  "1137451": [],
+  "1855048": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J06",
+      "className": "J06",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J06B",
+      "className": "J06B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J06BC",
+      "className": "Antibacterial monoclonal antibodies",
+      "atcLevel": 4
+    }
+  ],
+  "107129": [],
+  "860432": [],
+  "37776": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01A",
+      "className": "L01A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01AX",
+      "className": "Other alkylating agents",
+      "atcLevel": 4
+    }
+  ],
+  "1844493": [],
+  "2678931": [
+    {
+      "classId": "C",
+      "className": "C",
+      "atcLevel": 1
+    },
+    {
+      "classId": "C02",
+      "className": "C02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "C02K",
+      "className": "C02K",
+      "atcLevel": 3
+    },
+    {
+      "classId": "C02KX",
+      "className": "Antihypertensives for pulmonary arterial hypertension",
+      "atcLevel": 4
+    }
+  ],
+  "235572": [],
+  "140108": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J02",
+      "className": "J02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J02A",
+      "className": "J02A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J02AX",
+      "className": "Other antimycotics for systemic use",
+      "atcLevel": 4
+    }
+  ],
+  "2723761": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FF",
+      "className": "PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1111103": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A07",
+      "className": "A07",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A07A",
+      "className": "A07A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A07AA",
+      "className": "Antibiotics",
+      "atcLevel": 4
+    }
+  ],
+  "6069": [
+    {
+      "classId": "D",
+      "className": "D",
+      "atcLevel": 1
+    },
+    {
+      "classId": "D11",
+      "className": "D11",
+      "atcLevel": 2
+    },
+    {
+      "classId": "D11A",
+      "className": "D11A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "D11AX",
+      "className": "Other dermatologicals",
+      "atcLevel": 4
+    },
+    {
+      "classId": "P",
+      "className": "P",
+      "atcLevel": 1
+    },
+    {
+      "classId": "P02",
+      "className": "P02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "P02C",
+      "className": "P02C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "P02CF",
+      "className": "Avermectines",
+      "atcLevel": 4
+    }
+  ],
+  "227518": [],
+  "1597614": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J01",
+      "className": "J01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J01C",
+      "className": "J01C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J01CG",
+      "className": "Beta-lactamase inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "221050": [],
+  "1988648": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J05",
+      "className": "J05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J05A",
+      "className": "J05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J05AX",
+      "className": "Other antivirals",
+      "atcLevel": 4
+    }
+  ],
+  "353107": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J01",
+      "className": "J01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J01D",
+      "className": "J01D",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J01DH",
+      "className": "Carbapenems",
+      "atcLevel": 4
+    }
+  ],
+  "2716802": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J06",
+      "className": "J06",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J06B",
+      "className": "J06B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J06BD",
+      "className": "Antiviral monoclonal antibodies",
+      "atcLevel": 4
+    }
+  ],
+  "719872": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J05",
+      "className": "J05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J05A",
+      "className": "J05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J05AJ",
+      "className": "Integrase inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1992684": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BK",
+      "className": "Sodium-glucose co-transporter 2 (SGLT2) inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BD",
+      "className": "Combinations of oral blood glucose lowering drugs",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BA",
+      "className": "Biguanides",
+      "atcLevel": 4
+    }
+  ],
+  "1726988": [
+    {
+      "classId": "V",
+      "className": "V",
+      "atcLevel": 1
+    },
+    {
+      "classId": "V03",
+      "className": "V03",
+      "atcLevel": 2
+    },
+    {
+      "classId": "V03A",
+      "className": "V03A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "V03AB",
+      "className": "Antidotes",
+      "atcLevel": 4
+    }
+  ],
+  "1540824": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J01",
+      "className": "J01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J01X",
+      "className": "J01X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J01XX",
+      "className": "Other antibacterials",
+      "atcLevel": 4
+    }
+  ],
+  "2481183": [],
+  "1734635": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J05",
+      "className": "J05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J05A",
+      "className": "J05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J05AP",
+      "className": "Antivirals for treatment of HCV infections",
+      "atcLevel": 4
+    }
+  ],
+  "253174": [],
+  "2055755": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J05",
+      "className": "J05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J05A",
+      "className": "J05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J05AG",
+      "className": "Non-nucleoside reverse transcriptase inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "J05AR",
+      "className": "Antivirals for treatment of HIV infections, combinations",
+      "atcLevel": 4
+    }
+  ],
+  "29406": [],
+  "358255": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A04",
+      "className": "A04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A04A",
+      "className": "A04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A04AD",
+      "className": "Other antiemetics",
+      "atcLevel": 4
+    }
+  ],
+  "466527": [],
+  "1992672": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BK",
+      "className": "Sodium-glucose co-transporter 2 (SGLT2) inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BD",
+      "className": "Combinations of oral blood glucose lowering drugs",
+      "atcLevel": 4
+    }
+  ],
+  "2475830": [
+    {
+      "classId": "C",
+      "className": "C",
+      "atcLevel": 1
+    },
+    {
+      "classId": "C01",
+      "className": "C01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "C01D",
+      "className": "C01D",
+      "atcLevel": 3
+    },
+    {
+      "classId": "C01DX",
+      "className": "Other vasodilators used in cardiac diseases",
+      "atcLevel": 4
+    }
+  ],
+  "2571293": [],
+  "1992825": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BK",
+      "className": "Sodium-glucose co-transporter 2 (SGLT2) inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BD",
+      "className": "Combinations of oral blood glucose lowering drugs",
+      "atcLevel": 4
+    },
+    {
+      "classId": "A10BH",
+      "className": "Dipeptidyl peptidase 4 (DPP-4) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2587901": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J05",
+      "className": "J05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J05A",
+      "className": "J05A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J05AB",
+      "className": "Nucleosides and nucleotides excl. reverse transcriptase inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1547099": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N05",
+      "className": "N05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N05C",
+      "className": "N05C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N05CJ",
+      "className": "Orexin receptor antagonists",
+      "atcLevel": 4
+    }
+  ],
+  "2567226": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01X",
+      "className": "L01X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01XX",
+      "className": "Other antineoplastic agents",
+      "atcLevel": 4
+    }
+  ],
+  "1547545": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FF",
+      "className": "PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "298583": [],
+  "1310216": [],
+  "34482": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J01",
+      "className": "J01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J01D",
+      "className": "J01D",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J01DH",
+      "className": "Carbapenems",
+      "atcLevel": 4
+    }
+  ],
+  "282446": [
+    {
+      "classId": "J",
+      "className": "J",
+      "atcLevel": 1
+    },
+    {
+      "classId": "J02",
+      "className": "J02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "J02A",
+      "className": "J02A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "J02AC",
+      "className": "Triazole and tetrazole derivatives",
+      "atcLevel": 4
+    }
+  ],
+  "2716481": [
+    {
+      "classId": "A",
+      "className": "A",
+      "atcLevel": 1
+    },
+    {
+      "classId": "A10",
+      "className": "A10",
+      "atcLevel": 2
+    },
+    {
+      "classId": "A10B",
+      "className": "A10B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "A10BH",
+      "className": "Dipeptidyl peptidase 4 (DPP-4) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1344": [],
+  "68442": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L03",
+      "className": "L03",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L03A",
+      "className": "L03A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L03AA",
+      "className": "Colony stimulating factors",
+      "atcLevel": 4
+    }
+  ],
+  "263034": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FE",
+      "className": "EGFR (Epidermal Growth Factor Receptor) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2123180": [
+    {
+      "classId": "M",
+      "className": "M",
+      "atcLevel": 1
+    },
+    {
+      "classId": "M05",
+      "className": "M05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "M05B",
+      "className": "M05B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "M05BX",
+      "className": "Other drugs affecting bone structure and mineralization",
+      "atcLevel": 4
+    }
+  ],
+  "2103479": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AB",
+      "className": "Tumor necrosis factor alpha (TNF-alpha) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2696256": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01X",
+      "className": "L01X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01XX",
+      "className": "Other antineoplastic agents",
+      "atcLevel": 4
+    },
+    {
+      "classId": "S",
+      "className": "S",
+      "atcLevel": 1
+    },
+    {
+      "classId": "S01",
+      "className": "S01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "S01L",
+      "className": "S01L",
+      "atcLevel": 3
+    },
+    {
+      "classId": "S01LA",
+      "className": "Antineovascularisation agents",
+      "atcLevel": 4
+    }
+  ],
+  "2045614": [
+    {
+      "classId": "N",
+      "className": "N",
+      "atcLevel": 1
+    },
+    {
+      "classId": "N02",
+      "className": "N02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "N02C",
+      "className": "N02C",
+      "atcLevel": 3
+    },
+    {
+      "classId": "N02CD",
+      "className": "Calcitonin gene-related peptide (CGRP) antagonists",
+      "atcLevel": 4
+    }
+  ],
+  "2682955": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FX",
+      "className": "Other monoclonal antibodies and antibody drug conjugates",
+      "atcLevel": 4
+    }
+  ],
+  "2587790": [
+    {
+      "classId": "R",
+      "className": "R",
+      "atcLevel": 1
+    },
+    {
+      "classId": "R03",
+      "className": "R03",
+      "atcLevel": 2
+    },
+    {
+      "classId": "R03D",
+      "className": "R03D",
+      "atcLevel": 3
+    },
+    {
+      "classId": "R03DX",
+      "className": "Other systemic drugs for obstructive airway diseases",
+      "atcLevel": 4
+    }
+  ],
+  "1649479": [
+    {
+      "classId": "C",
+      "className": "C",
+      "atcLevel": 1
+    },
+    {
+      "classId": "C01",
+      "className": "C01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "C01E",
+      "className": "C01E",
+      "atcLevel": 3
+    },
+    {
+      "classId": "C01EB",
+      "className": "Other cardiac preparations",
+      "atcLevel": 4
+    }
+  ],
+  "2706347": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AJ",
+      "className": "Complement inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "805452": [
+    {
+      "classId": "B",
+      "className": "B",
+      "atcLevel": 1
+    },
+    {
+      "classId": "B02",
+      "className": "B02",
+      "atcLevel": 2
+    },
+    {
+      "classId": "B02B",
+      "className": "B02B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "B02BX",
+      "className": "Other systemic hemostatics",
+      "atcLevel": 4
+    }
+  ],
+  "338036": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L03",
+      "className": "L03",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L03A",
+      "className": "L03A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L03AA",
+      "className": "Colony stimulating factors",
+      "atcLevel": 4
+    }
+  ],
+  "2266523": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AB",
+      "className": "Tumor necrosis factor alpha (TNF-alpha) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2046138": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FG",
+      "className": "VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors",
+      "atcLevel": 4
+    },
+    {
+      "classId": "S",
+      "className": "S",
+      "atcLevel": 1
+    },
+    {
+      "classId": "S01",
+      "className": "S01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "S01L",
+      "className": "S01L",
+      "atcLevel": 3
+    },
+    {
+      "classId": "S01LA",
+      "className": "Antineovascularisation agents",
+      "atcLevel": 4
+    }
+  ],
+  "1876119": [
+    {
+      "classId": "H",
+      "className": "H",
+      "atcLevel": 1
+    },
+    {
+      "classId": "H05",
+      "className": "H05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "H05B",
+      "className": "H05B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "H05BX",
+      "className": "Other anti-parathyroid agents",
+      "atcLevel": 4
+    }
+  ],
+  "1492727": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AA",
+      "className": "Selective immunosuppressants",
+      "atcLevel": 4
+    }
+  ],
+  "283838": [
+    {
+      "classId": "B",
+      "className": "B",
+      "atcLevel": 1
+    },
+    {
+      "classId": "B03",
+      "className": "B03",
+      "atcLevel": 2
+    },
+    {
+      "classId": "B03X",
+      "className": "B03X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "B03XA",
+      "className": "Other antianemic preparations",
+      "atcLevel": 4
+    }
+  ],
+  "105694": [],
+  "2472325": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FA",
+      "className": "CD20 (Clusters of Differentiation 20) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "2550714": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01X",
+      "className": "L01X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01XX",
+      "className": "Other antineoplastic agents",
+      "atcLevel": 4
+    }
+  ],
+  "384379": [
+    {
+      "classId": "H",
+      "className": "H",
+      "atcLevel": 1
+    },
+    {
+      "classId": "H05",
+      "className": "H05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "H05B",
+      "className": "H05B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "H05BX",
+      "className": "Other anti-parathyroid agents",
+      "atcLevel": 4
+    }
+  ],
+  "2174802": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FD",
+      "className": "HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1872251": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L04",
+      "className": "L04",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L04A",
+      "className": "L04A",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L04AC",
+      "className": "Interleukin inhibitors",
+      "atcLevel": 4
+    }
+  ],
+  "1721264": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01X",
+      "className": "L01X",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01XL",
+      "className": "Antineoplastic cell and gene therapy",
+      "atcLevel": 4
+    }
+  ],
+  "1597258": [
+    {
+      "classId": "L",
+      "className": "L",
+      "atcLevel": 1
+    },
+    {
+      "classId": "L01",
+      "className": "L01",
+      "atcLevel": 2
+    },
+    {
+      "classId": "L01F",
+      "className": "L01F",
+      "atcLevel": 3
+    },
+    {
+      "classId": "L01FX",
+      "className": "Other monoclonal antibodies and antibody drug conjugates",
+      "atcLevel": 4
+    }
+  ],
+  "993449": [
+    {
+      "classId": "M",
+      "className": "M",
+      "atcLevel": 1
+    },
+    {
+      "classId": "M05",
+      "className": "M05",
+      "atcLevel": 2
+    },
+    {
+      "classId": "M05B",
+      "className": "M05B",
+      "atcLevel": 3
+    },
+    {
+      "classId": "M05BX",
+      "className": "Other drugs affecting bone structure and mineralization",
+      "atcLevel": 4
+    }
+  ]
+}

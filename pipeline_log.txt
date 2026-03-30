@@ -1,0 +1,16 @@
+2026-03-30 12:04:57,827 [INFO] Loading 4Q2025-LabelerContacts.csv
+2026-03-30 12:04:57,836 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 12:09:10,438 [INFO] Loading 4Q2025-LabelerContacts.csv
+2026-03-30 12:09:10,449 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 12:32:43,060 [INFO] === NetGuard Pipeline started at 2026-03-30 12:32:43.060911 ===
+2026-03-30 12:32:43,062 [INFO] Cache sizes — OpenFDA: 0, RxNorm: 111, RxClass: 108
+2026-03-30 12:32:43,062 [INFO] Loading /Users/rahulshah/Desktop/netguard_gtm/4Q2025-LabelerContacts.csv
+2026-03-30 12:32:43,071 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 12:32:43,072 [INFO] No CMS file provided. Part D scoring will output zeros.
+2026-03-30 12:32:43,072 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
+2026-03-30 12:37:13,029 [INFO] === NetGuard Pipeline started at 2026-03-30 12:37:13.029653 ===
+2026-03-30 12:37:13,041 [INFO] Cache sizes — OpenFDA: 47, RxNorm: 111, RxClass: 108
+2026-03-30 12:37:13,041 [INFO] Loading /Users/rahulshah/Desktop/netguard_gtm/4Q2025-LabelerContacts.csv
+2026-03-30 12:37:13,053 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 12:37:13,053 [INFO] No CMS file provided. Part D scoring will output zeros.
+2026-03-30 12:37:13,053 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
