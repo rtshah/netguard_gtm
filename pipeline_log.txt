@@ -14,3 +14,466 @@
 2026-03-30 12:37:13,053 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
 2026-03-30 12:37:13,053 [INFO] No CMS file provided. Part D scoring will output zeros.
 2026-03-30 12:37:13,053 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
+2026-03-30 12:54:49,767 [INFO] OpenFDA: 74 no-match manufacturers, 0 with no active Rx products
+2026-03-30 12:54:49,769 [INFO] No-match manufacturers:
+  00003 | E.R. SQUIBB & SONS, LLC.
+  00024 | SANOFI-AVENTIS, US LLC
+  00053 | CSL BEHRING L.L.C.
+  00088 | SANOFI-AVENTIS U.S.LLC
+  00096 | PERSON & COVEY, INC.
+  00132 | C B FLEET COMPANY INC
+  00224 | KONSYL PHARMACEUTICALS, INC.
+  00406 | SPEC GX, LLC
+  13107 | AUROBINDO PHARMA USA, INC.
+  21922 | ENCUBE ETHICALS PVT. LTD.
+  23635 | SPEC GX, LLC.
+  24658 | PURACAP LAB. DBA BLU PHARMACEUTICALS
+  42195 | XSPIRE PHARMA LLC
+  42385 | LAURUS LABS PRIVATE LIMITED
+  43547 | SOLCO HEALTHCARE USA, LLC
+  45043 | MANCHESTER PHARMACEUTICALS CORPORATION
+  50844 | LNK INTERNATIONAL, INC.
+  51097 | Alexza Pharmaceuticals Inc.
+  51285 | TEVA WOMENS HEALTH INC
+  51672 | TARO PHARMACEUTICALS USA,  INC.
+  52054 | AMEDRA PHARMACEUTICALS, LLC
+  53097 | THE PHARMA NETWORK, LLC
+  54505 | LINEAGE THERAPEUTICS INC.
+  54643 | SANDOZ MANUFACTURING INC
+  54828 | Life Molecular Imaging, Ltd
+  54859 | LLORENS PHARMACEUTICALS INT'L DIVISION
+  55670 | MOORE MEDICAL
+  59365 | COOPER SURGICAL INC.
+  59528 | NEPHRO-TECH, INC.
+  59627 | BIOGEN IDEC MA, INC.
+  59651 | AUROBINDO PHARMA USA, INC.
+  61476 | GC Biopharma USA, Inc.
+  64720 | COREPHARMA, LLC
+  64875 | DANCO LABORATORIES, LLC
+  64950 | LEHIGH VALLEY TECHNOLOGIES, INC.
+  66215 | ACTELION PHARMACEUTICALS U.S., INC.
+  67112 | MEDECOR PHARMA, LLC
+  67308 | DUSA PHARMACEUTICALS, INC.
+  67877 | ASCEND LABORATORIES, L.L.C.
+  68418 | BIOCODEX, INC.
+  68611 | ALIMERA SCIENCES, INC.
+  69516 | INTERCEPT PHARMACEUTICALS, INC.
+  69528 | Metacel Pharmaceuticals
+  69660 | CLOVIS ONCOLOGY, INC.
+  69911 | CSL BEHRING LEGNAU AG
+  70211 | TYCHASIS CORPORATION
+  70257 | SAOL THERAPEUTICS, INC.
+  70510 | MITSUBISHI TANABE PHARMA AMERICA, INC.
+  70752 | QUAGEN PHARMACUETICALS LLC
+  70839 | NODEN PHARMA USA, INC.
+  71090 | STRONGBRIDGE U.S. INC.
+  71127 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT
+  71800 | Innovida Pharmaceutique Corporation
+  71981 | DOMPE FARMACEUTICI S.P.A.
+  72126 | AKCEA THERAPEUTICS, INC.
+  72495 | MILLICENT U.S., INC.
+  72928 | Q BIOMED, INC.
+  73079 | Eiger Biopharmaceuticals Inc.
+  73179 | Reata Pharmaceuticals, Inc.
+  73534 | Avalo Therapeutics Inc.
+  73536 | Pharmaessentia Corporation
+  73606 | APL Sales I LLC
+  73607 | Amivas (US), LLC
+  75788 | SCYNEXIS, INC.
+  76388 | ASPEN GLOBAL INCORPORATED
+  80203 | Bioverativ U.S. LLC
+  81672 | Dermavant Sciences Inc.
+  81749 | Calliditas Therapeutics US Inc.
+  81964 | US Antibiotics
+  82036 | Zambon USA, Ltd
+  82154 | zr pharma& GmbH
+  82829 | Iveric Bio Inc.
+  84054 | Alpha Cognition USA, Inc.
+  85633 | Estiva Generics
+2026-03-30 12:54:49,769 [INFO] Step 2: Classifying drugs via RxNorm/RxClass...
+2026-03-30 12:54:49,776 [INFO] Unique generic names to classify: 5868
+2026-03-30 12:55:04,866 [WARNING] RxNorm: No match for drug '6-Aminopenicillanic Acid'
+2026-03-30 12:55:51,882 [INFO] === NetGuard Pipeline started at 2026-03-30 12:55:51.882462 ===
+2026-03-30 12:55:51,921 [INFO] Cache sizes — OpenFDA: 304, RxNorm: 148, RxClass: 140
+2026-03-30 12:55:51,921 [INFO] Loading /Users/rahulshah/Desktop/netguard_gtm/4Q2025-LabelerContacts.csv
+2026-03-30 12:55:51,938 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 12:55:51,939 [INFO] No CMS file provided. Part D scoring will output zeros.
+2026-03-30 12:55:51,948 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
+2026-03-30 12:55:56,034 [WARNING] RxNorm: No match for drug 'ADQUEY'
+2026-03-30 13:06:02,879 [INFO] OpenFDA: 74 no-match manufacturers, 0 with no active Rx products
+2026-03-30 13:06:02,880 [INFO] No-match manufacturers:
+  00003 | E.R. SQUIBB & SONS, LLC.
+  00024 | SANOFI-AVENTIS, US LLC
+  00053 | CSL BEHRING L.L.C.
+  00088 | SANOFI-AVENTIS U.S.LLC
+  00096 | PERSON & COVEY, INC.
+  00132 | C B FLEET COMPANY INC
+  00224 | KONSYL PHARMACEUTICALS, INC.
+  00406 | SPEC GX, LLC
+  13107 | AUROBINDO PHARMA USA, INC.
+  21922 | ENCUBE ETHICALS PVT. LTD.
+  23635 | SPEC GX, LLC.
+  24658 | PURACAP LAB. DBA BLU PHARMACEUTICALS
+  42195 | XSPIRE PHARMA LLC
+  42385 | LAURUS LABS PRIVATE LIMITED
+  43547 | SOLCO HEALTHCARE USA, LLC
+  45043 | MANCHESTER PHARMACEUTICALS CORPORATION
+  50844 | LNK INTERNATIONAL, INC.
+  51097 | Alexza Pharmaceuticals Inc.
+  51285 | TEVA WOMENS HEALTH INC
+  51672 | TARO PHARMACEUTICALS USA,  INC.
+  52054 | AMEDRA PHARMACEUTICALS, LLC
+  53097 | THE PHARMA NETWORK, LLC
+  54505 | LINEAGE THERAPEUTICS INC.
+  54643 | SANDOZ MANUFACTURING INC
+  54828 | Life Molecular Imaging, Ltd
+  54859 | LLORENS PHARMACEUTICALS INT'L DIVISION
+  55670 | MOORE MEDICAL
+  59365 | COOPER SURGICAL INC.
+  59528 | NEPHRO-TECH, INC.
+  59627 | BIOGEN IDEC MA, INC.
+  59651 | AUROBINDO PHARMA USA, INC.
+  61476 | GC Biopharma USA, Inc.
+  64720 | COREPHARMA, LLC
+  64875 | DANCO LABORATORIES, LLC
+  64950 | LEHIGH VALLEY TECHNOLOGIES, INC.
+  66215 | ACTELION PHARMACEUTICALS U.S., INC.
+  67112 | MEDECOR PHARMA, LLC
+  67308 | DUSA PHARMACEUTICALS, INC.
+  67877 | ASCEND LABORATORIES, L.L.C.
+  68418 | BIOCODEX, INC.
+  68611 | ALIMERA SCIENCES, INC.
+  69516 | INTERCEPT PHARMACEUTICALS, INC.
+  69528 | Metacel Pharmaceuticals
+  69660 | CLOVIS ONCOLOGY, INC.
+  69911 | CSL BEHRING LEGNAU AG
+  70211 | TYCHASIS CORPORATION
+  70257 | SAOL THERAPEUTICS, INC.
+  70510 | MITSUBISHI TANABE PHARMA AMERICA, INC.
+  70752 | QUAGEN PHARMACUETICALS LLC
+  70839 | NODEN PHARMA USA, INC.
+  71090 | STRONGBRIDGE U.S. INC.
+  71127 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT
+  71800 | Innovida Pharmaceutique Corporation
+  71981 | DOMPE FARMACEUTICI S.P.A.
+  72126 | AKCEA THERAPEUTICS, INC.
+  72495 | MILLICENT U.S., INC.
+  72928 | Q BIOMED, INC.
+  73079 | Eiger Biopharmaceuticals Inc.
+  73179 | Reata Pharmaceuticals, Inc.
+  73534 | Avalo Therapeutics Inc.
+  73536 | Pharmaessentia Corporation
+  73606 | APL Sales I LLC
+  73607 | Amivas (US), LLC
+  75788 | SCYNEXIS, INC.
+  76388 | ASPEN GLOBAL INCORPORATED
+  80203 | Bioverativ U.S. LLC
+  81672 | Dermavant Sciences Inc.
+  81749 | Calliditas Therapeutics US Inc.
+  81964 | US Antibiotics
+  82036 | Zambon USA, Ltd
+  82154 | zr pharma& GmbH
+  82829 | Iveric Bio Inc.
+  84054 | Alpha Cognition USA, Inc.
+  85633 | Estiva Generics
+2026-03-30 13:06:02,880 [INFO] Step 2: Classifying drugs via RxNorm/RxClass...
+2026-03-30 13:06:02,888 [INFO] Unique generic names to classify: 5868
+2026-03-30 13:06:05,343 [WARNING] RxNorm: No match for drug 'ADQUEY'
+2026-03-30 13:13:16,811 [INFO] === NetGuard Pipeline started at 2026-03-30 13:13:16.811897 ===
+2026-03-30 13:13:16,859 [INFO] Cache sizes — OpenFDA: 594, RxNorm: 675, RxClass: 545
+2026-03-30 13:13:16,859 [INFO] Loading /Users/rahulshah/Desktop/netguard_gtm/4Q2025-LabelerContacts.csv
+2026-03-30 13:13:16,867 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 13:13:16,867 [INFO] No CMS file provided. Part D scoring will output zeros.
+2026-03-30 13:13:16,867 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
+2026-03-30 13:16:14,631 [INFO] OpenFDA: 74 no-match manufacturers, 0 with no active Rx products
+2026-03-30 13:16:14,632 [INFO] No-match manufacturers:
+  00003 | E.R. SQUIBB & SONS, LLC.
+  00024 | SANOFI-AVENTIS, US LLC
+  00053 | CSL BEHRING L.L.C.
+  00088 | SANOFI-AVENTIS U.S.LLC
+  00096 | PERSON & COVEY, INC.
+  00132 | C B FLEET COMPANY INC
+  00224 | KONSYL PHARMACEUTICALS, INC.
+  00406 | SPEC GX, LLC
+  13107 | AUROBINDO PHARMA USA, INC.
+  21922 | ENCUBE ETHICALS PVT. LTD.
+  23635 | SPEC GX, LLC.
+  24658 | PURACAP LAB. DBA BLU PHARMACEUTICALS
+  42195 | XSPIRE PHARMA LLC
+  42385 | LAURUS LABS PRIVATE LIMITED
+  43547 | SOLCO HEALTHCARE USA, LLC
+  45043 | MANCHESTER PHARMACEUTICALS CORPORATION
+  50844 | LNK INTERNATIONAL, INC.
+  51097 | Alexza Pharmaceuticals Inc.
+  51285 | TEVA WOMENS HEALTH INC
+  51672 | TARO PHARMACEUTICALS USA,  INC.
+  52054 | AMEDRA PHARMACEUTICALS, LLC
+  53097 | THE PHARMA NETWORK, LLC
+  54505 | LINEAGE THERAPEUTICS INC.
+  54643 | SANDOZ MANUFACTURING INC
+  54828 | Life Molecular Imaging, Ltd
+  54859 | LLORENS PHARMACEUTICALS INT'L DIVISION
+  55670 | MOORE MEDICAL
+  59365 | COOPER SURGICAL INC.
+  59528 | NEPHRO-TECH, INC.
+  59627 | BIOGEN IDEC MA, INC.
+  59651 | AUROBINDO PHARMA USA, INC.
+  61476 | GC Biopharma USA, Inc.
+  64720 | COREPHARMA, LLC
+  64875 | DANCO LABORATORIES, LLC
+  64950 | LEHIGH VALLEY TECHNOLOGIES, INC.
+  66215 | ACTELION PHARMACEUTICALS U.S., INC.
+  67112 | MEDECOR PHARMA, LLC
+  67308 | DUSA PHARMACEUTICALS, INC.
+  67877 | ASCEND LABORATORIES, L.L.C.
+  68418 | BIOCODEX, INC.
+  68611 | ALIMERA SCIENCES, INC.
+  69516 | INTERCEPT PHARMACEUTICALS, INC.
+  69528 | Metacel Pharmaceuticals
+  69660 | CLOVIS ONCOLOGY, INC.
+  69911 | CSL BEHRING LEGNAU AG
+  70211 | TYCHASIS CORPORATION
+  70257 | SAOL THERAPEUTICS, INC.
+  70510 | MITSUBISHI TANABE PHARMA AMERICA, INC.
+  70752 | QUAGEN PHARMACUETICALS LLC
+  70839 | NODEN PHARMA USA, INC.
+  71090 | STRONGBRIDGE U.S. INC.
+  71127 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT
+  71800 | Innovida Pharmaceutique Corporation
+  71981 | DOMPE FARMACEUTICI S.P.A.
+  72126 | AKCEA THERAPEUTICS, INC.
+  72495 | MILLICENT U.S., INC.
+  72928 | Q BIOMED, INC.
+  73079 | Eiger Biopharmaceuticals Inc.
+  73179 | Reata Pharmaceuticals, Inc.
+  73534 | Avalo Therapeutics Inc.
+  73536 | Pharmaessentia Corporation
+  73606 | APL Sales I LLC
+  73607 | Amivas (US), LLC
+  75788 | SCYNEXIS, INC.
+  76388 | ASPEN GLOBAL INCORPORATED
+  80203 | Bioverativ U.S. LLC
+  81672 | Dermavant Sciences Inc.
+  81749 | Calliditas Therapeutics US Inc.
+  81964 | US Antibiotics
+  82036 | Zambon USA, Ltd
+  82154 | zr pharma& GmbH
+  82829 | Iveric Bio Inc.
+  84054 | Alpha Cognition USA, Inc.
+  85633 | Estiva Generics
+2026-03-30 13:16:14,632 [INFO] Step 2: Classifying drugs via RxNorm/RxClass...
+2026-03-30 13:16:14,639 [INFO] Unique generic names to classify: 5868
+2026-03-30 13:16:14,640 [INFO] Using 8 parallel workers for RxNorm/RxClass lookups
+2026-03-30 13:16:57,086 [WARNING] RxNorm: No match for drug 'Daspone'
+2026-03-30 13:18:33,691 [WARNING] RxNorm: No match for drug 'Daspone'
+2026-03-30 13:18:42,669 [WARNING] RxNorm: No match for drug 'Daspone'
+2026-03-30 13:20:03,620 [INFO] OpenFDA: 74 no-match manufacturers, 0 with no active Rx products
+2026-03-30 13:20:03,620 [INFO] No-match manufacturers:
+  00003 | E.R. SQUIBB & SONS, LLC.
+  00024 | SANOFI-AVENTIS, US LLC
+  00053 | CSL BEHRING L.L.C.
+  00088 | SANOFI-AVENTIS U.S.LLC
+  00096 | PERSON & COVEY, INC.
+  00132 | C B FLEET COMPANY INC
+  00224 | KONSYL PHARMACEUTICALS, INC.
+  00406 | SPEC GX, LLC
+  13107 | AUROBINDO PHARMA USA, INC.
+  21922 | ENCUBE ETHICALS PVT. LTD.
+  23635 | SPEC GX, LLC.
+  24658 | PURACAP LAB. DBA BLU PHARMACEUTICALS
+  42195 | XSPIRE PHARMA LLC
+  42385 | LAURUS LABS PRIVATE LIMITED
+  43547 | SOLCO HEALTHCARE USA, LLC
+  45043 | MANCHESTER PHARMACEUTICALS CORPORATION
+  50844 | LNK INTERNATIONAL, INC.
+  51097 | Alexza Pharmaceuticals Inc.
+  51285 | TEVA WOMENS HEALTH INC
+  51672 | TARO PHARMACEUTICALS USA,  INC.
+  52054 | AMEDRA PHARMACEUTICALS, LLC
+  53097 | THE PHARMA NETWORK, LLC
+  54505 | LINEAGE THERAPEUTICS INC.
+  54643 | SANDOZ MANUFACTURING INC
+  54828 | Life Molecular Imaging, Ltd
+  54859 | LLORENS PHARMACEUTICALS INT'L DIVISION
+  55670 | MOORE MEDICAL
+  59365 | COOPER SURGICAL INC.
+  59528 | NEPHRO-TECH, INC.
+  59627 | BIOGEN IDEC MA, INC.
+  59651 | AUROBINDO PHARMA USA, INC.
+  61476 | GC Biopharma USA, Inc.
+  64720 | COREPHARMA, LLC
+  64875 | DANCO LABORATORIES, LLC
+  64950 | LEHIGH VALLEY TECHNOLOGIES, INC.
+  66215 | ACTELION PHARMACEUTICALS U.S., INC.
+  67112 | MEDECOR PHARMA, LLC
+  67308 | DUSA PHARMACEUTICALS, INC.
+  67877 | ASCEND LABORATORIES, L.L.C.
+  68418 | BIOCODEX, INC.
+  68611 | ALIMERA SCIENCES, INC.
+  69516 | INTERCEPT PHARMACEUTICALS, INC.
+  69528 | Metacel Pharmaceuticals
+  69660 | CLOVIS ONCOLOGY, INC.
+  69911 | CSL BEHRING LEGNAU AG
+  70211 | TYCHASIS CORPORATION
+  70257 | SAOL THERAPEUTICS, INC.
+  70510 | MITSUBISHI TANABE PHARMA AMERICA, INC.
+  70752 | QUAGEN PHARMACUETICALS LLC
+  70839 | NODEN PHARMA USA, INC.
+  71090 | STRONGBRIDGE U.S. INC.
+  71127 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT
+  71800 | Innovida Pharmaceutique Corporation
+  71981 | DOMPE FARMACEUTICI S.P.A.
+  72126 | AKCEA THERAPEUTICS, INC.
+  72495 | MILLICENT U.S., INC.
+  72928 | Q BIOMED, INC.
+  73079 | Eiger Biopharmaceuticals Inc.
+  73179 | Reata Pharmaceuticals, Inc.
+  73534 | Avalo Therapeutics Inc.
+  73536 | Pharmaessentia Corporation
+  73606 | APL Sales I LLC
+  73607 | Amivas (US), LLC
+  75788 | SCYNEXIS, INC.
+  76388 | ASPEN GLOBAL INCORPORATED
+  80203 | Bioverativ U.S. LLC
+  81672 | Dermavant Sciences Inc.
+  81749 | Calliditas Therapeutics US Inc.
+  81964 | US Antibiotics
+  82036 | Zambon USA, Ltd
+  82154 | zr pharma& GmbH
+  82829 | Iveric Bio Inc.
+  84054 | Alpha Cognition USA, Inc.
+  85633 | Estiva Generics
+2026-03-30 13:20:03,620 [INFO] Step 2: Classifying drugs via RxNorm/RxClass...
+2026-03-30 13:20:03,629 [INFO] Unique generic names to classify: 5868
+2026-03-30 13:20:18,083 [WARNING] RxNorm: No match for drug '6-Aminopenicillanic Acid'
+2026-03-30 13:21:09,513 [WARNING] RxNorm: No match for drug 'ADQUEY'
+2026-03-30 13:21:44,524 [INFO] Step 3: Checking Part D formulary coverage...
+2026-03-30 13:21:44,525 [INFO] Assembling final results and computing scores...
+2026-03-30 13:21:44,635 [INFO] === Pipeline complete at 2026-03-30 13:21:44.635222 (elapsed: 0:08:27.823325) ===
+2026-03-30 13:21:44,635 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
+2026-03-30 13:21:44,635 [INFO] Priority tiers — High: 0, Medium: 524, Low: 228, No Rx: 74
+2026-03-30 13:41:31,930 [WARNING] Request error on https://rxnav.nlm.nih.gov/REST/rxclass/class/byRxcui.json: HTTPSConnectionPool(host='rxnav.nlm.nih.gov', port=443): Read timed out. (read timeout=30). Retry 1 in 2.0s
+2026-03-30 13:44:07,343 [WARNING] Request error on https://rxnav.nlm.nih.gov/REST/rxclass/class/byRxcui.json: HTTPSConnectionPool(host='rxnav.nlm.nih.gov', port=443): Read timed out. (read timeout=30). Retry 1 in 2.0s
+2026-03-30 13:44:34,797 [WARNING] RxNorm: No match for drug 'Daspone'
+2026-03-30 13:55:48,403 [INFO] Step 3: Checking Part D formulary coverage...
+2026-03-30 13:55:48,414 [INFO] Assembling final results and computing scores...
+2026-03-30 13:55:49,188 [INFO] === Pipeline complete at 2026-03-30 13:55:49.188066 (elapsed: 0:59:57.305604) ===
+2026-03-30 13:55:49,188 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
+2026-03-30 13:55:49,188 [INFO] Priority tiers — High: 0, Medium: 524, Low: 228, No Rx: 74
+2026-03-30 13:56:40,183 [INFO] === NetGuard Pipeline started at 2026-03-30 13:56:40.183035 ===
+2026-03-30 13:56:40,241 [INFO] Cache sizes — OpenFDA: 704, RxNorm: 1588, RxClass: 1282
+2026-03-30 13:56:40,241 [INFO] Loading /Users/rahulshah/Desktop/netguard_gtm/4Q2025-LabelerContacts.csv
+2026-03-30 13:56:40,325 [INFO] Loaded 839 rows. Removed 13 terminated. 826 active.
+2026-03-30 13:56:40,325 [INFO] Loading CMS formulary file: basic drugs formulary file  PPUF_2025Q4.txt
+2026-03-30 13:56:40,325 [INFO] Importing CMS formulary into SQLite (this may take a few minutes)...
+2026-03-30 13:56:40,326 [INFO] CMS column mapping: {'ndc': 'NDC', 'tier_level_value': 'TIER_LEVEL_VALUE', 'prior_auth': 'PRIOR_AUTHORIZATION_YN', 'step_therapy': 'STEP_THERAPY_YN', 'quantity_limit': 'QUANTITY_LIMIT_YN'}
+2026-03-30 13:56:40,517 [INFO]   Imported 50,000 rows...
+2026-03-30 13:56:40,717 [INFO]   Imported 100,000 rows...
+2026-03-30 13:56:40,919 [INFO]   Imported 150,000 rows...
+2026-03-30 13:56:41,109 [INFO]   Imported 200,000 rows...
+2026-03-30 13:56:41,305 [INFO]   Imported 250,000 rows...
+2026-03-30 13:56:41,496 [INFO]   Imported 300,000 rows...
+2026-03-30 13:56:41,684 [INFO]   Imported 350,000 rows...
+2026-03-30 13:56:41,874 [INFO]   Imported 400,000 rows...
+2026-03-30 13:56:42,062 [INFO]   Imported 450,000 rows...
+2026-03-30 13:56:42,251 [INFO]   Imported 500,000 rows...
+2026-03-30 13:56:42,440 [INFO]   Imported 550,000 rows...
+2026-03-30 13:56:42,629 [INFO]   Imported 600,000 rows...
+2026-03-30 13:56:42,819 [INFO]   Imported 650,000 rows...
+2026-03-30 13:56:43,012 [INFO]   Imported 700,000 rows...
+2026-03-30 13:56:43,202 [INFO]   Imported 750,000 rows...
+2026-03-30 13:56:43,390 [INFO]   Imported 800,000 rows...
+2026-03-30 13:56:43,581 [INFO]   Imported 850,000 rows...
+2026-03-30 13:56:43,775 [INFO]   Imported 900,000 rows...
+2026-03-30 13:56:43,962 [INFO]   Imported 950,000 rows...
+2026-03-30 13:56:44,155 [INFO]   Imported 1,000,000 rows...
+2026-03-30 13:56:44,339 [INFO]   Imported 1,050,000 rows...
+2026-03-30 13:56:44,531 [INFO]   Imported 1,100,000 rows...
+2026-03-30 13:56:44,610 [INFO] CMS import complete: 1,121,429 rows. Creating index...
+2026-03-30 13:56:44,931 [INFO] Index created.
+2026-03-30 13:56:44,932 [INFO] Step 1: Fetching drug portfolios from OpenFDA...
+2026-03-30 13:56:44,960 [INFO] OpenFDA: 74 no-match manufacturers, 0 with no active Rx products
+2026-03-30 13:56:44,960 [INFO] No-match manufacturers:
+  00003 | E.R. SQUIBB & SONS, LLC.
+  00024 | SANOFI-AVENTIS, US LLC
+  00053 | CSL BEHRING L.L.C.
+  00088 | SANOFI-AVENTIS U.S.LLC
+  00096 | PERSON & COVEY, INC.
+  00132 | C B FLEET COMPANY INC
+  00224 | KONSYL PHARMACEUTICALS, INC.
+  00406 | SPEC GX, LLC
+  13107 | AUROBINDO PHARMA USA, INC.
+  21922 | ENCUBE ETHICALS PVT. LTD.
+  23635 | SPEC GX, LLC.
+  24658 | PURACAP LAB. DBA BLU PHARMACEUTICALS
+  42195 | XSPIRE PHARMA LLC
+  42385 | LAURUS LABS PRIVATE LIMITED
+  43547 | SOLCO HEALTHCARE USA, LLC
+  45043 | MANCHESTER PHARMACEUTICALS CORPORATION
+  50844 | LNK INTERNATIONAL, INC.
+  51097 | Alexza Pharmaceuticals Inc.
+  51285 | TEVA WOMENS HEALTH INC
+  51672 | TARO PHARMACEUTICALS USA,  INC.
+  52054 | AMEDRA PHARMACEUTICALS, LLC
+  53097 | THE PHARMA NETWORK, LLC
+  54505 | LINEAGE THERAPEUTICS INC.
+  54643 | SANDOZ MANUFACTURING INC
+  54828 | Life Molecular Imaging, Ltd
+  54859 | LLORENS PHARMACEUTICALS INT'L DIVISION
+  55670 | MOORE MEDICAL
+  59365 | COOPER SURGICAL INC.
+  59528 | NEPHRO-TECH, INC.
+  59627 | BIOGEN IDEC MA, INC.
+  59651 | AUROBINDO PHARMA USA, INC.
+  61476 | GC Biopharma USA, Inc.
+  64720 | COREPHARMA, LLC
+  64875 | DANCO LABORATORIES, LLC
+  64950 | LEHIGH VALLEY TECHNOLOGIES, INC.
+  66215 | ACTELION PHARMACEUTICALS U.S., INC.
+  67112 | MEDECOR PHARMA, LLC
+  67308 | DUSA PHARMACEUTICALS, INC.
+  67877 | ASCEND LABORATORIES, L.L.C.
+  68418 | BIOCODEX, INC.
+  68611 | ALIMERA SCIENCES, INC.
+  69516 | INTERCEPT PHARMACEUTICALS, INC.
+  69528 | Metacel Pharmaceuticals
+  69660 | CLOVIS ONCOLOGY, INC.
+  69911 | CSL BEHRING LEGNAU AG
+  70211 | TYCHASIS CORPORATION
+  70257 | SAOL THERAPEUTICS, INC.
+  70510 | MITSUBISHI TANABE PHARMA AMERICA, INC.
+  70752 | QUAGEN PHARMACUETICALS LLC
+  70839 | NODEN PHARMA USA, INC.
+  71090 | STRONGBRIDGE U.S. INC.
+  71127 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT
+  71800 | Innovida Pharmaceutique Corporation
+  71981 | DOMPE FARMACEUTICI S.P.A.
+  72126 | AKCEA THERAPEUTICS, INC.
+  72495 | MILLICENT U.S., INC.
+  72928 | Q BIOMED, INC.
+  73079 | Eiger Biopharmaceuticals Inc.
+  73179 | Reata Pharmaceuticals, Inc.
+  73534 | Avalo Therapeutics Inc.
+  73536 | Pharmaessentia Corporation
+  73606 | APL Sales I LLC
+  73607 | Amivas (US), LLC
+  75788 | SCYNEXIS, INC.
+  76388 | ASPEN GLOBAL INCORPORATED
+  80203 | Bioverativ U.S. LLC
+  81672 | Dermavant Sciences Inc.
+  81749 | Calliditas Therapeutics US Inc.
+  81964 | US Antibiotics
+  82036 | Zambon USA, Ltd
+  82154 | zr pharma& GmbH
+  82829 | Iveric Bio Inc.
+  84054 | Alpha Cognition USA, Inc.
+  85633 | Estiva Generics
+2026-03-30 13:56:44,960 [INFO] Step 2: Classifying drugs via RxNorm/RxClass...
+2026-03-30 13:56:44,969 [INFO] Unique generic names to classify: 5868
+2026-03-30 13:56:44,969 [INFO] Using 8 parallel workers for RxNorm/RxClass lookups
+2026-03-30 14:00:36,505 [INFO] Step 3: Checking Part D formulary coverage...
+2026-03-30 14:00:36,508 [INFO] Assembling final results and computing scores...
+2026-03-30 14:00:37,340 [INFO] === Pipeline complete at 2026-03-30 14:00:37.340848 (elapsed: 0:03:57.157813) ===
+2026-03-30 14:00:37,340 [INFO] Output written to: /Users/rahulshah/Desktop/netguard_gtm/netguard_leads_scored.csv
+2026-03-30 14:00:37,341 [INFO] Priority tiers — High: 25, Medium: 501, Low: 226, No Rx: 74
+2026-03-30 14:01:26,257 [WARNING] Request error on https://rxnav.nlm.nih.gov/REST/approximateTerm.json: HTTPSConnectionPool(host='rxnav.nlm.nih.gov', port=443): Read timed out. (read timeout=30). Retry 1 in 2.0s

@@ -18,7 +18,9 @@ import os
 import re
 import sqlite3
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 
@@ -43,13 +45,20 @@ OUTPUT_FILE = BASE_DIR / "netguard_leads_scored.csv"
 OPENFDA_BASE = "https://api.fda.gov/drug/ndc.json"
 RXNORM_BASE = "https://rxnav.nlm.nih.gov/REST"
 
+# Thread safety for concurrent cache writes in Step 2
+_rxnorm_lock = threading.Lock()
+_rxclass_lock = threading.Lock()
+
+# Number of parallel workers for RxNorm/RxClass lookups (NLM has no rate limit)
+RXNORM_WORKERS = 8
+
 # Rate-limit buffers.
 # Unauthenticated OpenFDA: 40 req/min → 1.5 s minimum; we use 2.0 s for safety.
 # Authenticated OpenFDA:   240 req/min → 0.25 s; we use 0.35 s.
-# RxNorm/RxClass: NLM is lenient; 0.4 s keeps us well under any soft limit.
+# RxNorm/RxClass: NLM has no published rate limit; 0.1 s is polite and fast.
 OPENFDA_SLEEP_UNAUTH = 2.0
 OPENFDA_SLEEP_AUTH = 0.35
-RXNORM_SLEEP = 0.4
+RXNORM_SLEEP = 0.1
 
 LEGAL_SUFFIXES = [
     r"\bLLC\b", r"\bINC\b", r"\bCORP\b", r"\bLTD\b", r"\bCO\b",
@@ -343,8 +352,9 @@ def fetch_manufacturer_drugs(labeler_name: str, api_key: str,
 # ---------------------------------------------------------------------------
 def get_rxcui(drug_name: str, cache: dict) -> str | None:
     key = drug_name.strip().lower()
-    if key in cache:
-        return cache[key]
+    with _rxnorm_lock:
+        if key in cache:
+            return cache[key]
 
     # Primary lookup
     params = {"name": drug_name, "search": "1"}
@@ -371,8 +381,9 @@ def get_rxcui(drug_name: str, cache: dict) -> str | None:
     if not rxcui:
         logger.warning(f"RxNorm: No match for drug '{drug_name}'")
 
-    cache[key] = rxcui
-    save_cache(RXNORM_CACHE_FILE, cache)
+    with _rxnorm_lock:
+        cache[key] = rxcui
+        save_cache(RXNORM_CACHE_FILE, cache)
     return rxcui
 
 
@@ -382,8 +393,9 @@ def _atc_level_from_length(n: int) -> int:
 
 
 def get_atc_classes(rxcui: str, cache: dict) -> list[dict]:
-    if rxcui in cache:
-        return cache[rxcui]
+    with _rxclass_lock:
+        if rxcui in cache:
+            return cache[rxcui]
 
     params = {"rxcui": rxcui, "relaSource": "ATC"}
     data = get_with_retry(f"{RXNORM_BASE}/rxclass/class/byRxcui.json", params=params)
@@ -410,8 +422,6 @@ def get_atc_classes(rxcui: str, cache: dict) -> list[dict]:
                 if parent_code not in seen_codes:
                     seen_codes.add(parent_code)
                     atc_level = _atc_level_from_length(seg_len)
-                    # Only the original entry has an authoritative className;
-                    # parent codes get a placeholder that scripts can ignore.
                     entry_name = class_name if seg_len == len(full_code) else parent_code
                     classes.append({
                         "classId": parent_code,
@@ -419,8 +429,9 @@ def get_atc_classes(rxcui: str, cache: dict) -> list[dict]:
                         "atcLevel": atc_level,
                     })
 
-    cache[rxcui] = classes
-    save_cache(RXCLASS_CACHE_FILE, cache)
+    with _rxclass_lock:
+        cache[rxcui] = classes
+        save_cache(RXCLASS_CACHE_FILE, cache)
     return classes
 
 
@@ -546,12 +557,15 @@ def setup_cms_db(cms_file_path: str) -> sqlite3.Connection:
                 continue
 
             def safe_int(col_name):
-                if col_name and row.get(col_map[col_name]):
-                    try:
-                        return int(float(row[col_map[col_name]]))
-                    except (ValueError, TypeError):
-                        return 0
-                return 0
+                if not col_name or not col_map.get(col_name):
+                    return 0
+                val = (row.get(col_map[col_name]) or "").strip().upper()
+                if val in ("Y", "YES", "TRUE", "1"):
+                    return 1
+                try:
+                    return int(float(val))
+                except (ValueError, TypeError):
+                    return 0
 
             tier = safe_int("tier_level_value")
             pa = safe_int("prior_auth")
@@ -777,14 +791,25 @@ def run_pipeline(csv_path: str, api_key: str, cms_file: str | None):
                 all_generics.add(g)
 
     logger.info(f"Unique generic names to classify: {len(all_generics)}")
+    logger.info(f"Using {RXNORM_WORKERS} parallel workers for RxNorm/RxClass lookups")
 
-    # Pre-fetch all RxCUIs and ATC classes
-    generic_to_atc = {}
-    for generic_name in tqdm(sorted(all_generics), desc="RxNorm/RxClass lookup"):
+    def classify_one(generic_name: str) -> tuple[str, list[dict]]:
         rxcui = get_rxcui(generic_name, rxnorm_cache)
         if rxcui:
             atc_list = get_atc_classes(rxcui, rxclass_cache)
-            generic_to_atc[generic_name] = atc_list
+            return generic_name, atc_list
+        return generic_name, []
+
+    generic_to_atc = {}
+    sorted_generics = sorted(all_generics)
+    with ThreadPoolExecutor(max_workers=RXNORM_WORKERS) as executor:
+        futures = {executor.submit(classify_one, g): g for g in sorted_generics}
+        with tqdm(total=len(sorted_generics), desc="RxNorm/RxClass lookup") as pbar:
+            for future in as_completed(futures):
+                name, atc_list = future.result()
+                if atc_list:
+                    generic_to_atc[name] = atc_list
+                pbar.update(1)
 
     # -----------------------------------------------------------------------
     # Step 3 — Part D formulary
